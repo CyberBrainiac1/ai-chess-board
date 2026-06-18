@@ -56,3 +56,20 @@ The current X-axis design uses a belt drive and pancake stepper motor. This shou
 - Make sure the electromagnet lines up with each square.
 - Keep shrinking the mechanism so the board does not get too thick.
 - Start connecting the CAD design to the electronics and control software.
+
+## Automated Chessboard BOM
+
+| # | Part | Qty | Selected spec / option | Purpose | Est. unit price | Est. total | Notes |
+| - | ---- | --- | ---------------------- | ------- | --------------- | ---------- | ----- |
+| 1 | Round magnets | 1 pack | 50pcs, 15mm x 1.5mm round magnets | Magnets for the chess pieces | $0.99 | $0.99 | Used inside the pieces so the electromagnet can pull them |
+| 2 | Round electromagnet | 1 | P15/H15mm, 12V suction electromagnet | Moves the chess pieces from under the board | $3.83 | $3.83 | Small enough to mount on the moving carriage |
+| 3 | NEMA 17 stepper motor | 2 | 42x42x38mm, 1.5A, 42Ncm, 1.8° | Main motion motors | $10.99 | $21.98 | Using 2 of the bigger NEMA 17 motors |
+| 4 | Pancake NEMA 17 stepper motor | 1 | 42x23mm, 1A, 17Ncm, 1.8° | Compact belt-driven axis motor | $10.50 | $10.50 | Smaller motor for tight spaces |
+| 5 | T8 lead screw kit | 1 set | 2pcs 400mm T8 lead screws with nuts, 8mm lead | Linear motion system | $6.21 | $6.21 | Comes as a 2-pack |
+| 6 | A4988 stepper driver modules | 1 pack | 5pcs A4988 drivers with heat sinks | Controls the stepper motors | $10.19 | $10.19 | Enough drivers for multiple axes |
+| 7 | Estimated tax | 1 | About 10% of parts subtotal | Sales tax estimate | $5.37 | $5.37 | May change depending on checkout |
+| 8 | Estimated shipping / import cost | 1 | Shipping and import padding | Covers shipping or import fees | $10.00 | $10.00 | Added as a safe estimate |
+| 9 | Extra buffer | 1 | Just-in-case extra cost | Covers price changes or small missing parts | $10.00 | $10.00 | Added so the budget is not too tight |
+
+**Estimated parts subtotal:** $53.70  
+**Estimated total with tax, shipping, and buffer:** **~$80.00**
